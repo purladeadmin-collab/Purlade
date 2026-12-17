@@ -1,7 +1,7 @@
 {
-  "versija": "0.9.47",
+  "versija": "0.9.48",
   "fails": "datora/purlade.zip",
-  "sha256": "a75a8dde591cb796a104816798521ba57c4c6b243554ffdf1c7333a653d28ed3",
-  "izmers": 12169725,
-  "sagatavots": "13.12.2026"
+  "sha256": "ccf841c4261ab28441ce80c1990e8d5022692b1b228168b5b6010b7210296732",
+  "izmers": 12169983,
+  "sagatavots": "17.12.2026"
 }
